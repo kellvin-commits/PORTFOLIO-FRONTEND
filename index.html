@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/kelly2-prof.png" type="image/x-icon">
+    <title>Kelvin || Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <nav>
+            <a href="#home" class="logo">Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div id="scene-container" class="scene-container"></div>
+        <div class="hero-content">
+            <h1>Hello, I'm <span class="highlight">Kelvin</span></h1>
+            <h2>Creative Developer & Designer</h2>
+            <p>I create captivating digital experiences through innovative development and thoughtful design, bringing ideas to life with clean code and stunning visuals.</p>
+            <a href="#projects" class="cta-button">View My Work</a>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects">
+            <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/commerce.jpg" alt="Project 1">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-description">A modern e-commerce platform with advanced filtering, cart functionality, and secure payment processing.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                    </div>
+                
+
+                  <div class="links">
+                    <a class="live" href="">LIVE DEMO</a>
+                    <a class="git" href="">GITHUB</a>
+                </div>
+              
+            </div>
+            
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/threeD.jpg" alt="Project 2">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">3D Product Visualization</h3>
+                    <p class="project-description">Interactive 3D product viewer allowing users to examine products from all angles with customization options.</p>
+                    <div class="project-tags">
+                        <span class="tag">Three.js</span>
+                        <span class="tag">WebGL</span>
+                        <span class="tag">GSAP</span>
+                    </div>
+                </div>
+                <div class="links">
+                    <a class="live" href="">LIVE DEMO</a>
+                    <a class="git" href="">GITHUB</a>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/shot1-students.png" alt="Project 3">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Students Analytics</h3>
+                    <p class="project-description"> Students data visualization dashboard featuring real-time updates, interactive updates, and customizable reporting.</p>
+                    <div class="project-tags">
+                        <span class="tag">React.js</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                </div>
+                  <div class="links">
+                    <a class="live" href="https://students-alpha-three.vercel.app/">LIVE DEMO</a>
+                    <a class="git" href="">GITHUB</a>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about">
+            <div class="about-text">
+                <h3>A bit about myself</h3>
+                <p>I'm a creative developer with  2 years of experience crafting digital experiences that engage users and solve real-world problems. My passion lies at the intersection of design and technology, where I transform ideas into functional, beautiful solutions.</p>
+                <p>When I'm not coding, you can find me experimenting with new web technologies, contributing to open-source projects, or exploring nature for fresh inspiration.</p>
+                <p>I'm always open to new opportunities and collaborations, so feel free to reach out if you'd like to create something amazing together!</p>
+            </div>
+            <div class="about-image">
+                <div class="about-image-wrapper">
+                    <img src="images/kelly-prof.png" alt="Profile Picture">
+                </div>
+            </div>
+        </div>
+        
+        <div class="skills">
+            <div class="skill">
+                <div class="skill-icon">💻</div>
+                <div class="skill-name">HTML/CSS</div>
+            </div>
+            <div class="skill">
+                <div class="skill-icon">📱</div>
+                <div class="skill-name">JavaScript</div>
+            </div>
+            <div class="skill">
+                <div class="skill-icon">⚛️</div>
+                <div class="skill-name">React</div>
+            </div>
+            <div class="skill">
+                <div class="skill-icon">🔄</div>
+                <div class="skill-name">Node.js</div>
+            </div>
+            <div class="skill">
+                <div class="skill-icon">🎨</div>
+                <div class="skill-name">UI/UX Design</div>
+            </div>
+            <div class="skill">
+                <div class="skill-icon">🌐</div>
+                <div class="skill-name">MongoDb</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>Have a project in mind or just want to chat? Feel free to reach out using the form below and I'll get back to you as soon as possible.</p>
+        
+        <form class="contact-form">
+            <div class="form-group">
+                <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" name="email" class="form-control" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+                <input type="text" id="subject" name="subject" class="form-control" placeholder="Subject">
+            </div>
+            <div class="form-group">
+                <textarea class="form-control" id="message" name="message" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="contact-left">
+            <h1 class="subtitle">Contact Me</h1>
+            <p> EMAIL: <a href="mailto:kellyvin868@gmail.com" style="text-decoration: none; color:white">kelkip5059@gmail.com</a> </p>
+            <p>TEL: <a href="tel:+254114895068" style="text-decoration: none; color:white"> +254-114895068</a></p>
+        </div>
+        <div class="kellycv">
+        <a href="images/kellycv.pdf" download  class="btn btn2" style="text-decoration: none;">Download CV</a>
+
+    </div>
+            <div class="social-icons">
+                <a href="https://facebook.com/"><img src="images/facebook.png" width="20" ></a>
+                <a href="https://twitter.com/"><img src="images/twitter.jpg" width="20" ></a>
+                <a href="https://instagram.com/"><img src="images/instagram.jpg" width="20" ></a>
+                <a href="tel:+254114895068"><img src="images/whatsapp.jpg" width="20" >0114895068</a>
+            </div>
+        <div class="social-links">
+            <a href="#" class="social-link">📘</a>
+            <a href="#" class="social-link">📷</a>
+            <a href="#" class="social-link">📱</a>
+            <a href="#" class="social-link">📝</a>
+        </div>
+        <p class="copyright">© 2025 Kelvin Kiprop. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="pp.js"></script>
+</body>
+</html>
